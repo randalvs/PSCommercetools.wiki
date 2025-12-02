@@ -50,6 +50,8 @@
 6. Close the PowerShell session.
 7. Start a new terminal with PowerShell extension active.
 > The provider will be loaded now and is ready to receive commands and execute scripts.
+
+> Implicit importing of modules is not (currently) supported by this provider.
 # Manage Commercetools drives
 ## Create a new Commercetools drive
 ## Automatically
