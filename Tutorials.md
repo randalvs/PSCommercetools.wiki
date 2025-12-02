@@ -15,7 +15,7 @@
 ## Uninstall
 1. Start a new PowerShell session.
 2. Type `Uninstall-Module PSCommercetools.Provider`.
-### Installed versions overview
+## Installed versions overview
 > As different versions of the provider can be installed side-by-side it might be necessary to get an overview of what versions are installed.
 1. Start a new PowerShell session.
 2. Type `Get-Module PSCommercetools.Provider -ListAvailable`.
@@ -37,6 +37,10 @@
 6. Start a new PowerShell session.
 > The provider will be loaded now and is ready to receive commands.
 ## Using the provider in Visual Studio Code
+> The real strength of the provider shows when it is used in the PowerShell extensions for Visual Studio code. Powerful scripts can be build, executed and debugged. Also you can easily build an library with scripts that you can use over and over again.
+### Prerequisites
+> Installed provider [(see Setup / Install)](#install).
+> Installed [Visual Studio Code](https://code.visualstudio.com/) with the [PowerShell extension](https://code.visualstudio.com/docs/languages/powershell).
 # Manage Commercetools drives
 ## Create a new Commercetools drive
 ## Automatically
