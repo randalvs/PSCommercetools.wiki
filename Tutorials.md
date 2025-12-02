@@ -48,7 +48,8 @@
 4. Add `Import-Module PSCommercetools.Provider` to the file.
 5. Save the file.
 6. Close the PowerShell session.
-7. Start a new PowerShell session.
+7. Start a new terminal with PowerShell extension active.
+> The provider will be loaded now and is ready to receive commands and execute scripts.
 # Manage Commercetools drives
 ## Create a new Commercetools drive
 ## Automatically
