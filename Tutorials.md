@@ -27,6 +27,15 @@
 1. Start a new PowerShell session.
 2. Type `Import-Module PSCommercetools.Provider`.
 ## Start the provider automatically
+> The provider can be loaded and started automatically when PowerShell starts by adding it to the PowerShell profile.
+> Below descriptions are based on Windows OS. For other operation systems (MacOS or Linux) some steps might be different.
+1. Start a new PowerShell session.
+2. Type `notepad $PROFILE`.
+3. Add `Import-Module PSCommercetools.Provider` to the file.
+4. Save the file.
+5. Close the PowerShell session.
+6. Start a new PowerShell session.
+> The provider will be loaded now and is ready to receive commands.
 ## Using the provider in Visual Studio Code
 # Manage Commercetools drives
 ## Create a new Commercetools drive
