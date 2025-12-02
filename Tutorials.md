@@ -86,5 +86,9 @@ Import-Module PSCommercetools.Provider
 Remove-Module PSCommercetools.Provider -Force
 ```
 # Manage Commercetools drives
+## Prerequisites
+> Installed provider [(see Setup / Install)](#install).
+
+> Commercetools environment with [API client](https://docs.commercetools.com/api/getting-started/create-api-client) pointing to it.
 ## Create a new Commercetools drive
 ## Automatically
