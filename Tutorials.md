@@ -22,7 +22,7 @@
 ***
 # Starting the provider
 ## Prerequisites
-> Installed provider [see installation](#installation).
+> Installed provider [see installation](#install).
 ## Manually start the provider
 ## Start the provider automatically
 ## Using the provider in Visual Studio Code
