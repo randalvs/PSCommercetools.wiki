@@ -89,6 +89,26 @@ Remove-Module PSCommercetools.Provider -Force
 ## Prerequisites
 > Installed provider [(see Setup / Install)](#install).
 
-> Commercetools environment with [API client](https://docs.commercetools.com/api/getting-started/create-api-client) pointing to it.
+> Commercetools project with [API client](https://docs.commercetools.com/api/getting-started/create-api-client) pointing to it. For this tutorial a 60 trial project (named `my-b2c-shop`) with prefilled [B2C demo data](https://docs.commercetools.com/merchant-center/getting-started/explore-b2c-sample-data) is used. The created API client has scopes `manage_project`, `manage_api_clients` and `view_api_clients`
 ## Create a new Commercetools drive
+> A PSDrive can be created to point to a specific Commercetools project. The drive is the entry point to send commands to the Commercetools project from PowerShell.
+1. Start a new PowerShell session.
+2. Type: 
+```powershell
+New-PSDrive -PSProvider PSCommercetools `
+     -Name shop `
+     -Root shop:\ `
+     -ProjectKey my-b2c-shop `
+     -ClientId xxxxxxxxxxxxxxxxxxxxxxxx `
+     -ClientSecret yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy `
+     -Scopes "manage_project:my-b2c-shop manage_api_clients:my-b2c-shop view_api_clients:my-b2c-shop"
+```
+> The `Root` value must be the same as the value used for `Name` with `:\` added to it.
+
+> Use `ClientId` and `ClientSecret` values provided when creating the API client in Commercetools Merchant Center instead of dummy values above.
+3. Type:
+```powershell
+Get-PSDrive
+```
+to make sure the newly create drive is listed in the list of PowerShell drives.
 ## Automatically
