@@ -20,4 +20,10 @@
 1. Start a new PowerShell session.
 2. Type `Get-Module PSCommercetools.Provider -ListAvailable`.
 ***
+# Starting the provider
+## Manually start the provider
+## Start the provider automatically
+## Using the provider in Visual Studio Code
 # Manage Commercetools drives
+## Create a new Commercetools drive
+## Automatically
