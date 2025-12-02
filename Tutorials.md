@@ -106,9 +106,8 @@ New-PSDrive -PSProvider PSCommercetools `
 > The `Root` value must be the same as the value used for `Name` with `:\` added to it.
 
 > Use `ClientId` and `ClientSecret` values provided when creating the API client in Commercetools Merchant Center instead of dummy values above.
-3. Type:
+3. Type the following command to make sure the newly create drive is listed in the set of PowerShell drives.
 ```powershell
 Get-PSDrive
 ```
-to make sure the newly create drive is listed in the list of PowerShell drives.
 ## Automatically
