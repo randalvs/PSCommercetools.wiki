@@ -22,8 +22,10 @@
 ***
 # Starting the provider
 ## Prerequisites
-> Installed provider [see installation](#install).
+> Installed provider [(see Setup / Install)](#install).
 ## Manually start the provider
+1. Start a new PowerShell session.
+2. Type `Import-Module PSCommercetools.Provider`.
 ## Start the provider automatically
 ## Using the provider in Visual Studio Code
 # Manage Commercetools drives
