@@ -40,7 +40,15 @@
 > The real strength of the provider shows when it is used in the PowerShell extensions for Visual Studio code. Powerful scripts can be build, executed and debugged. Also you can easily build an library with scripts that you can use over and over again.
 ### Prerequisites
 > Installed provider [(see Setup / Install)](#install).
-> Installed [Visual Studio Code](https://code.visualstudio.com/) with the [PowerShell extension](https://code.visualstudio.com/docs/languages/powershell).
+
+> Installed [Visual Studio Code](https://code.visualstudio.com/) with the [PowerShell extension].(https://code.visualstudio.com/docs/languages/powershell).
+1. Start a new Visual Studio Code session.
+2. Make sure a terminal with PowerShell extensions active.
+3. In the PowerShell terminal window type `if (!(Test-Path -Path $PROFILE)) { New-Item -ItemType File -Path $PROFILE -Force } code $Profile`
+4. Add `Import-Module PSCommercetools.Provider` to the file.
+5. Save the file.
+6. Close the PowerShell session.
+7. Start a new PowerShell session.
 # Manage Commercetools drives
 ## Create a new Commercetools drive
 ## Automatically
