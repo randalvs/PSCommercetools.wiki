@@ -1,5 +1,6 @@
 # Setup
-## Prerequisites
+**Prerequisites**
+
 > **Microsoft PowerShell 7.5** (or higher) is required to run the provider.
 ## Install
 1. Start a new PowerShell session.
@@ -31,8 +32,14 @@ Uninstall-Module PSCommercetools.Provider
 Get-Module PSCommercetools.Provider -ListAvailable
 ```
 
+
+
+
+
 # Starting the provider
-## Prerequisites
+
+**Prerequisites**
+
 > Installed provider [(see Setup / Install)](#install).
 ## Manually start the provider
 1. Start a new PowerShell session.
@@ -58,7 +65,8 @@ Import-Module PSCommercetools.Provider`
 > The provider will be loaded now and is ready to receive commands.
 ## Using the provider in Visual Studio Code
 > The real strength of the provider shows when it is used in the PowerShell extensions for Visual Studio code. Powerful scripts can be build, executed and debugged. Also you can easily build an library with scripts that you can use over and over again.
-### Prerequisites
+**Prerequisites**
+
 > Installed provider [(see Setup / Install)](#install).
 
 > Installed [Visual Studio Code](https://code.visualstudio.com/) with the [PowerShell extension](https://code.visualstudio.com/docs/languages/powershell).
@@ -86,7 +94,8 @@ Remove-Module PSCommercetools.Provider -Force
 ```
 
 # Manage Commercetools drives
-## Prerequisites
+**Prerequisites**
+
 > Installed provider [(see Setup / Install)](#install).
 
 > Commercetools project with [API client](https://docs.commercetools.com/api/getting-started/create-api-client) pointing to it. For this tutorial a 60 trial project (named `my-b2c-shop`) with prefilled [B2C demo data](https://docs.commercetools.com/merchant-center/getting-started/explore-b2c-sample-data) is used. The created API client has scopes `manage_project`, `manage_api_clients` and `view_api_clients`
@@ -134,3 +143,28 @@ CTP_SCOPES=manage_project:my-b2c-shop manage_api_clients:my-b2c-shop view_api_cl
 ```powershell
 Get-PSDrive
 ```
+
+## Remove Commercetools drive
+
+# Get Commercetools entities
+
+## Get project entity
+
+## Get project child entities
+
+## Get project child entity
+
+## Get Json of project child entity
+
+## Copy Json of project child entity check entity to clipboard
+
+## Open Json of project child entity in Visual Studio Code
+
+# Create Commercetools entity
+
+# Update Commercetools entity
+
+# Delete Commercetools entity
+
+
+
