@@ -472,7 +472,7 @@ Executing this cmdlet with the path parameter pointing to the root of the drive 
 a list of the entity containers that are supported by the provider. Only the '-WithCount' parameter is allowed in this
 case. Providing other parameters will result in an exception. The output will look something like this:
 
-![get-childitem on root](images\get-childitem_root.jpg)
+![get-childitem on root](images/get-childitem_root.jpg)
 
 ## Get-Item cmdlet
 
@@ -655,7 +655,7 @@ CTP_CLIENT_ID=abcdef1234abcdesfd
 CTP_SCOPES=manage_project:abc-company
 ```
 
-![initialize default drive](images\initialize_default_drive.jpg)
+![initialize default drive](images/initialize_default_drive.jpg)
 
 > **_!_** If you want to temporarly skip initializing the default drive you can remove the .env file or you can set the variable `$SkipInitializeDefaultCommercetoolsDrive` to true before loading the provider module. This will skip initializing the default drive while an .env file is still be present in the profile folder.
 
