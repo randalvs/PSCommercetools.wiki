@@ -1,6 +1,6 @@
 Follow this tutorial (or parts of it) to get familiar with working with the PowerShell Commercetools provider.
-To follow along, you should have a general understanding of PowerShell. It is also beneficial if you know a bit about how modules and drives work.
 
+To follow along, you should have a general understanding of PowerShell (including how modules and drives work) and a working knowledge of the [commercetools API](https://docs.commercetools.com/api).
 # Setup
 
 **Prerequisites**
