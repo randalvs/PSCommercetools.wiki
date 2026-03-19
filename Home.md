@@ -711,6 +711,7 @@ Deletes an entity from Commercetools.
 
 ```powershell
     Remove-Item [-Path <string[]>]
+                [-Version <long>]
                 [-Expands <string[]>]         
 ```
 
@@ -719,6 +720,10 @@ Deletes an entity from Commercetools.
 - **Path** (mandatory)
 
   Array of paths to the entities that need to be removed.
+
+- **Version** (optional)
+
+  Version of the entity to remove. Will be checked against the current version if provided as a safeguard to delete the correct data.
 
 - **Expands** (optional)
 
@@ -878,6 +883,7 @@ Updates an existing Commercetools entity.
 
 ```powershell
 Update-Item [-Path <string[]>]
+            [-Version <long>]
             [-Actions <string>]
             [-CustomObjectDraft <string>]
             [-Expands <string[]>]
@@ -888,6 +894,10 @@ Update-Item [-Path <string[]>]
   Path to the Commercetools entity to be updated.
   If the path is ommitted the current location will be used or the path value must come from a piped drive entity
   container object (see samples).
+
+- **Version** (optional)
+
+  Version of the entity to update. Will be checked against the current version if provided as a safeguard to update the correct data.
 
 - **Actions** (optional)
 
