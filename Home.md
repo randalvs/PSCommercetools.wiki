@@ -293,7 +293,7 @@ $actions = @"
 ]
 "@
 
-Update-Item shop:\channels\5bd9c117-38bb-469f-b4b1-90677767fd2b -Actions $actions
+Update-Item shop:\channels\5bd9c117-38bb-469f-b4b1-90677767fd2b -Version 1 -Actions $actions
 ```
 
 > This will update the name of the channel with guid `5bd9c117-38bb-469f-b4b1-90677767fd2b` to `Updated Test Channel`.
@@ -312,7 +312,7 @@ Update-Item shop:\channels\5bd9c117-38bb-469f-b4b1-90677767fd2b -Actions $action
 2. Type:
 
 ```powershell
-Remove-Item shop:\channels\5bd9c117-38bb-469f-b4b1-90677767fd2b
+Remove-Item -Path shop:\channels\5bd9c117-38bb-469f-b4b1-90677767fd2b -Version 1
 ```
 
 > This will delete the channel with guid `5bd9c117-38bb-469f-b4b1-90677767fd2b`.
@@ -724,6 +724,7 @@ Deletes an entity from Commercetools.
 - **Version** (optional)
 
   Version of the entity to remove. Will be checked against the current version if provided as a safeguard to delete the correct data.
+  It is recommended to always provide the version.
 
 - **Expands** (optional)
 
@@ -735,7 +736,7 @@ Deletes an entity from Commercetools.
 #### Samples
 
 ```powershell
-Remove-Item -Path ct-abc:\channels\e81116d0-fb6a-42c2-b38a-e1550720229e
+Remove-Item -Path ct-abc:\channels\e81116d0-fb6a-42c2-b38a-e1550720229e -Version 1
 ```
 
 ```powershell
@@ -897,7 +898,8 @@ Update-Item [-Path <string[]>]
 
 - **Version** (optional)
 
-  Version of the entity to update. Will be checked against the current version if provided as a safeguard to update the correct data.
+  Version of the entity to update. Will be checked against the current version if provided as a safeguard to update the correct data. 
+  It is recommended to always provide the version.
 
 - **Actions** (optional)
 
@@ -921,11 +923,11 @@ Update-Item [-Path <string[]>]
 #### Samples
 
 ```powershell
-Update-Item -Path ct-abc:\products\006754dd-c316-4d56-96a0-9761137088b6 -Actions '[{"action": "changeName",  "name": { "en-US": "Updated Product Name" }}]'
+Update-Item -Path ct-abc:\products\006754dd-c316-4d56-96a0-9761137088b6 -Version 1 -Actions '[{"action": "changeName",  "name": { "en-US": "Updated Product Name" }}]'
 ```
 
 ```powershell
-Get-Item -Path ct-abc:\products\006754dd-c316-4d56-96a0-9761137088b6 | Update-Item -Actions '[{"action": "changeName",  "name": { "en-US": "Updated Product Name" }}]'
+Get-Item -Path ct-abc:\products\006754dd-c316-4d56-96a0-9761137088b6 | Update-Item -Version 1 -Actions '[{"action": "changeName",  "name": { "en-US": "Updated Product Name" }}]'
 ```
 
 ```powershell
@@ -939,7 +941,7 @@ $actionsList = [System.Collections.Generic.List[commercetools.Sdk.Api.Models.Cha
     [commercetools.Sdk.Api.Models.Channels.ChannelChangeNameAction]@{ Name = $nameLocalizedString }
 )
 
-Update-Item -Path ct-test:\channels\006754dd-c316-4d56-96a0-9761137088b8 -Actions $actionsList
+Update-Item -Path ct-test:\channels\006754dd-c316-4d56-96a0-9761137088b8 -Version 1 -Actions $actionsList
 ```
 
 ```powershell
